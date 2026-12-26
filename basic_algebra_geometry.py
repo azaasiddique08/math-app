@@ -100,38 +100,20 @@ def area_of_ellipse(semi_major, semi_minor):
     """
     return math.pi * semi_major * semi_minor
 
-# =====================================================================
-# DEMONSTRATIONS / EXAMPLES
-# =====================================================================
+if __name__ == "__main__":
+    print("--- ALGEBRA EXAMPLES ---")
+    print(f"1. Solve 2x + 4 = 0: x = {linear_equation_solver(2, 4)}")
+    print(f"2. Slope with rise=6, run=3: m = {slope_of_line(6, 3)}")
+    print(f"3. % Increase from 50 to 75: {percentage_increase(50, 75)}%")
+    print(
+        "4. Amount after 1 year (P=$1000, r=0.05): "
+        f"${compound_interest_one_period(1000, 0.05)}"
+    )
+    print(f"5. Mean of 15 and 25: {arithmetic_mean(15, 25)}")
 
-print("--- ALGEBRA EXAMPLES ---")
-# Example 1: Linear Equation (2x + 4 = 0)
-print(f"1. Solve 2x + 4 = 0: x = {linear_equation_solver(2, 4)}")
-
-# Example 2: Slope given rise=6 and run=3
-print(f"2. Slope with rise=6, run=3: m = {slope_of_line(6, 3)}")
-
-# Example 3: Percentage increase from 50 to 75
-print(f"3. % Increase from 50 to 75: {percentage_increase(50, 75)}%")
-
-# Example 4: Compound interest on $1000 at 5% rate for 1 year
-print(f"4. Amount after 1 year (P=$1000, r=0.05): ${compound_interest_one_period(1000, 0.05)}")
-
-# Example 5: Mean of 15 and 25
-print(f"5. Mean of 15 and 25: {arithmetic_mean(15, 25)}")
-
-print("\n--- GEOMETRY EXAMPLES ---")
-# Example 6: Area of Rectangle (length=10, width=5)
-print(f"6. Area of Rectangle (10x5): {area_of_rectangle(10, 5)}")
-
-# Example 7: Area of Triangle (base=8, height=6)
-print(f"7. Area of Triangle (base=8, height=6): {area_of_triangle(8, 6)}")
-
-# Example 8: Pythagorean theorem (sides 3 and 4)
-print(f"8. Hypotenuse of triangle with sides 3 and 4: {hypotenuse_length(3, 4)}")
-
-# Example 9: Perimeter of Rectangle (length=12, width=8)
-print(f"9. Perimeter of Rectangle (12x8): {perimeter_of_rectangle(12, 8)}")
-
-# Example 10: Area of Ellipse (semi-major=5, semi-minor=3)
-print(f"10. Area of Ellipse (a=5, b=3): {area_of_ellipse(5, 3):.4f}")
+    print("\n--- GEOMETRY EXAMPLES ---")
+    print(f"6. Area of Rectangle (10x5): {area_of_rectangle(10, 5)}")
+    print(f"7. Area of Triangle (8x6): {area_of_triangle(8, 6)}")
+    print(f"8. Hypotenuse of triangle with sides 3 and 4: {hypotenuse_length(3, 4)}")
+    print(f"9. Perimeter of Rectangle (12x8): {perimeter_of_rectangle(12, 8)}")
+    print(f"10. Area of Ellipse (a=5, b=3): {area_of_ellipse(5, 3):.4f}")
